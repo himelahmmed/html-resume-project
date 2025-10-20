@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Resume Project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> 
+    <style>
+        table, th, td{
+            border: 1px solid #333333;
+        }
+    
+        nav ul li{
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+    <!--Header Start-->
+    <header>
+            <h1>Himel Ahmmed</h1>
+            <img src="photos/himel_image.png" alt="Himel_Ahmmed_Photo" width="300px" height="250px">
+            <h2>Web Developer</h2>
+
+        <nav>
+            <ul>
+                <li><a href="http://www.almodina.com" target="_blank">Website</a></li>
+                <li><a href="http://www.linkdin.com" target="_blank">Linkdin</a></li>
+                <li><a href="http://www.github.com" target="_blank">GitHub</a></li>
+                <li><a href="http://www.facebook.com" target="_blank">Facebook Page</a></li>
+                <li><a href="tel:01516733469" target="_blank">Phone</a></li>
+                <li><a href="mailto:himelmahmud1998@gmail.com" target="_blank">Email</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <!--Header End-->
+
+    <!--Main Start-->
+    <main>
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>A well-written objective or summary on your resume can be the difference between getting rejected, or getting invited for an interview. Copy any of these Web development objective or summary examples, and use it as inspiration for your own resume. All examples are written by certified resume experts, and free for personal use.</p>
+        </section>
+
+        <section id="employment-history">
+            <h2>Employment History</h2>
+            <ol>
+                <li>
+                    <strong>Data Entry Operator :</strong><span> February 2023 to Continue</span>
+                    <p>Responsibilities: Data Entry, Google Sheet Maintain, MS-Excel, Social Media Management, E-Mail Handling.</p>
+                </li>
+                
+
+                <li>
+                    <strong>Operator</strong> <span>(Contractual): November 2022 to December 2022</span>
+                    <p>Responsibilities: Product Scan, Processing, Data Entry, Inbound & Outbound Handling.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <ul>
+                <li>
+                    <strong>Diploma In Engineering</strong>
+                    <p>Institute Name: Barguna Polytechnic Institute</p>
+                    <p>Department: Computer Technology</p>
+                    <p>Passing Year: 2021</p>
+                    <p>Result: 3.40 (Out of 4)</p>
+                </li>
+
+                <li>
+                    <strong>Bachelor of Arts</strong>
+                    <p>Institute Name: Sayed Fazlul Haque Degree College, Barguna</p>
+                    <p>Passing Year: 2019</p>
+                    <p>Result: 2.74 (Out of 4)</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Technologies</th>
+                        <th scope="col">Skill Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i></td>
+                    </tr>
+                    <tr>
+                        <td>TailWind</td>
+                        <td><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="Contact">
+            <h2>Contact Me</h2>
+            <form action="">
+                <div>
+                    <label for="name">Name: </label>
+                    <input required type="text" name="name" id="name" placeholder="Enter your name">
+                </div><br>
+                
+                <div>
+                    <label for="email">Email: </label>
+                    <input required type="email" name="email" id="email" placeholder="Enter your email">
+                </div><br>
+                
+                <fieldset>
+                    <legend>Gender:</legend>
+                    <input type="radio" name="gender" id="male" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" id="female" value="female">
+                    <label for="female">Female</label>
+                </fieldset>
+                <br>
+
+                <div>
+                    <label for="occupation">Occupation:</label>
+                    <select name="" id="occupation">
+                        <option value="cse">Web Developer</option>
+                        <option selected value="tech entrepreneur">Tech Entrepreneur</option>
+                        <option value="doctor">Doctor</option>
+                        <option value="uno">UNO</option>
+                    </select>
+                </div><br>
+
+                <div>
+                    <label for="message">Message:</label><br>
+                    <textarea name="message" id="message" placeholder="Write your message"></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+                <button type="reset">Clear</button>
+            </form><br>
+
+            <iframe title="address-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.512138086008!2d90.36727557362343!3d23.729109889596593!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755bf318933aabd%3A0x60b988ba10b2940b!2sBorhanpur%20Jame%20Masjid!5e0!3m2!1sen!2sbd!4v1760754481989!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+    <!--Main End-->
+
+    <!--Footer Start-->
+    <footer>
+        <p>Develoved by <i class="fa-regular fa-heart"></i> Himel Ahmmed</p>
+    </footer>
+    <!--Footer End-->
+</body>
+</html>
